@@ -74,6 +74,10 @@ Password: `Password123` — `admin@`, `manager@`, `meera@`, `sharavanan@`, `hasu
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
+## Database schema
+
+See **[../SCHEMA.md](../SCHEMA.md)** for all MongoDB collections, fields, and indexes.
+
 ## Related
 
 - Frontend README: [../frontend/README.md](../frontend/README.md)
